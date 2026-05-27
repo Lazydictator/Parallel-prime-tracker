@@ -50,6 +50,10 @@ Double-click the installer and click **Next** through the steps. It will:
 - Add it to Windows startup so it runs automatically when you turn on your PC
 
 ### Step 3 — First time setup
+<img width="1279" height="716" alt="Screenshot 2026-05-27 193423" src="https://github.com/user-attachments/assets/79916b6e-db86-4010-be6b-ee892d8f515e" />
+<img width="227" height="163" alt="Screenshot 2026-05-27 205720" src="https://github.com/user-attachments/assets/aedede02-342b-4847-897d-df6f95eabcd3" />
+<img width="1731" height="1068" alt="Screenshot 2026-05-27 210234" src="https://github.com/user-attachments/assets/b8434753-b0be-4d87-acea-4f13f1bde1f8" />
+<img width="901" height="418" alt="Screenshot 2026-05-27 210316" src="https://github.com/user-attachments/assets/e39d1d37-f003-4ca9-8d27-085aaf07764a" />
 
 When you first open the app, a setup window will appear:
 
